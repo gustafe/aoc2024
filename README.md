@@ -325,10 +325,10 @@ Leaderboard completion time: 02m31s
 
 ### Puzzles by difficulty  (leaderboard completion times)
 
-1. Day 21 - Keypad Conundrum: 01h01m23s
-1. Day 24 - Crossed Wires: 01h01m13s
-1. Day 17 - Chronospatial Computer: 44m39s
-1. Day 15 - Warehouse Woes: 30m00s
+1. Day 21 - TODO Keypad Conundrum: 01h01m23s
+1. Day 24 - TODO Crossed Wires: 01h01m13s
+1. Day 17 - TODO Chronospatial Computer: 44m39s
+1. Day 15 - TODO Warehouse Woes: 30m00s
 1. Day 12 - Garden Groups: 17m42s
 1. Day 20 - Race Condition: 15m58s
 1. Day 14 - Restroom Redoubt: 15m48s
@@ -341,7 +341,7 @@ Leaderboard completion time: 02m31s
 1. Day 11 - Plutonian Pebbles: 06m24s
 1. Day 18 - RAM Run: 05m55s
 1. Day 04 - Ceres Search: 05m41s
-1. Day 23 - LAN Party: 05m07s
+1. Day 23 - TODO LAN Party: 05m07s
 1. Day 25 - Code Chronicle: 04m43s
 1. Day 02 - Red Nosed Reports: 04m42s
 1. Day 10 - Hoof It: 04m14s
