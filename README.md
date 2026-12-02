@@ -47,6 +47,8 @@ Leaderboard completion time: 01h01m13s
 
 Last day of work before xmas and of course I have a customer call to deal with. I'll have to party with the LAN later. 
 
+_Completed 2026-12-01_.
+
 Score: 1
 
 Leaderboard completion time: 05m07s
@@ -341,7 +343,7 @@ Leaderboard completion time: 02m31s
 1. Day 11 - Plutonian Pebbles: 06m24s
 1. Day 18 - RAM Run: 05m55s
 1. Day 04 - Ceres Search: 05m41s
-1. Day 23 - TODO LAN Party: 05m07s
+1. Day 23 - LAN Party: 05m07s
 1. Day 25 - Code Chronicle: 04m43s
 1. Day 02 - Red Nosed Reports: 04m42s
 1. Day 10 - Hoof It: 04m14s
