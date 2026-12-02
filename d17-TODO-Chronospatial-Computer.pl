@@ -172,7 +172,7 @@ sub sec_to_hms {
 
 =pod
 
-=head3 Day 17: Chronospatial Computer
+=head3 L<Day 17: Chronospatial Computer|https://adventofcode.com/2024/day/17>
 
 =encoding utf8
 

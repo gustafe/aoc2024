@@ -30,7 +30,7 @@ Score: 1
 
 Leaderboard completion time: 04m43s
 
-### Day 24: Crossed Wires
+### [Day 24: Crossed Wires](https://adventofcode.com/2024/day/24)
 
 Xmas eve with my parents visiting didn't leave time for more than part 1.
 
@@ -71,7 +71,7 @@ Score: 2
 
 Leaderboard completion time: 12m15s
 
-### Day 21: Keypad Conundrum
+### [Day 21: Keypad Conundrum](https://adventofcode.com/2024/day/21)
 
 It's the Saturday before Christmas, I have 1,000 things to do, and I'm
 feeling sick. This will have to wait.
@@ -106,7 +106,7 @@ Score: 2
 
 Leaderboard completion time: 05m55s
 
-### Day 17: Chronospatial Computer
+### [Day 17: Chronospatial Computer](https://adventofcode.com/2024/day/17)
 
 Part 1 only for now.
 
@@ -126,7 +126,7 @@ Score: 2
 
 Leaderboard completion time: 13m47s
 
-### Day 15: Warehouse Woes
+### [Day 15: Warehouse Woes](https://adventofcode.com/2024/day/15)
 
 Part 1 done, part 2 in the backlog
 

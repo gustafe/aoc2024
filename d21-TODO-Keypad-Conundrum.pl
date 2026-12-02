@@ -7,7 +7,7 @@
 
 =pod
 
-=head3 Day 21: Keypad Conundrum
+=head3 L<Day 21: Keypad Conundrum|https://adventofcode.com/2024/day/21>
 
 =encoding utf8
 

@@ -127,7 +127,7 @@ sub sec_to_hms {
 
 =pod
 
-=head3 Day 15: Warehouse Woes
+=head3 L<Day 15: Warehouse Woes|https://adventofcode.com/2024/day/15>
 
 =encoding utf8  
 

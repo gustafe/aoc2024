@@ -106,7 +106,7 @@ sub sec_to_hms {
 
 =pod
 
-=head3 Day 24: Crossed Wires
+=head3 L<Day 24: Crossed Wires|https://adventofcode.com/2024/day/24>
 
 =encoding utf8
 
