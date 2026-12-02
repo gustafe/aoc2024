@@ -28,8 +28,6 @@ myself without help.
 
 =item Day 21
 
-=item Day 23 part 2
-
 =item Day 24 part 2
 
 =back
